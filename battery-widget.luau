@@ -35,6 +35,7 @@ noctalia.state.watch("pelta-battery-state", function(b)
     end
 end)
 
+barWidget.setTooltip("ASUS ROG PELTA battery level")
 barWidget.setGlyph("battery-off")
 
 function update()

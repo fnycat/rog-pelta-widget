@@ -12,6 +12,7 @@
 #define REPORT_LEN 64
 
 #define POWER_CMD 0x07
+#define POLL_INTERVAL 5
 
 hid_device* g_handle = NULL;
 
@@ -266,7 +267,7 @@ int main() {
         }
         fflush(stdout);
 
-        sleep(5);
+        sleep(POLL_INTERVAL);
     }
 
     hid_close(g_handle);
