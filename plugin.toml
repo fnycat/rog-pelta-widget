@@ -1,0 +1,18 @@
+id = "fnycat/pelta-battery"
+name = "ROG PELTA battery"
+version = "1.0.0"
+plugin_api = 3
+author = "fnycat"
+license = "MIT"
+dependencies = []
+tags = ["battery", "headphones", "widget"]
+icon = "battery"
+description = "Provides a bar widget to display the charge of the ASUS ROG PELTA when using 2.4GHz mode"
+
+[[service]]
+id = "peltad"
+entry = "daemon.luau"
+
+[[widget]]
+id = "pelta-widget"
+entry = "battery-widget.luau"
