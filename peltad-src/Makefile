@@ -1,5 +1,5 @@
 CC := gcc
-CFLAGS := -Wall -Wextra -MMD -MP
+CFLAGS := -Wall -Wextra -MMD -MP -O3
 LDLIBS := $(shell pkg-config --libs hidapi-hidraw)
 
 BUILD = ./build
